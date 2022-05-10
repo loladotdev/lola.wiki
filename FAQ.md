@@ -22,6 +22,7 @@ The minimal policy for Lola looks like this:
         "apigateway:GET",
         "appsync:ListGraphqlApis",
         "cloudformation:DescribeStacks",
+        "codepipeline:ListPipelines",
         "cognito-idp:ListUserPools",
         "dynamodb:DescribeTable",
         "dynamodb:ListTables",
@@ -47,8 +48,8 @@ The minimal policy for Lola looks like this:
         "s3:ListAllMyBuckets",
         "sns:ListTopics",
         "sqs:ListQueues",
-        "sts:GetFederationToken",
-        "states:ListStateMachines"
+        "states:ListStateMachines",
+        "sts:GetFederationToken"
       ],
       "Resource": "*"
     }

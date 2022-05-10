@@ -14,46 +14,45 @@ The minimal policy for Lola looks like this:
 
 ```
 {
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Sid": "LolaMinimal",
-            "Effect": "Allow",
-            "Action": [
-                "apigateway:GET",
-                "appsync:ListGraphqlApis",
-                "cloudformation:DescribeStacks",
-                "cognito-idp:ListUserPools",
-                "dynamodb:DescribeTable",
-                "dynamodb:ListTables",
-                "dynamodb:Query",
-                "dynamodb:Scan",
-                "ec2:DescribeInstances",
-                "ecr:DescribeRepositories",
-                "ecs:ListClusters",
-                "eks:ListClusters",
-                "events:ListEventBuses",
-                "events:ListRules",
-                "iam:ListAccountAliases",
-                "iam:ListRoles",
-                "iam:ListUsers",
-                "lambda:GetFunction",
-                "lambda:ListFunctions",
-                "logs:DescribeLogGroups",
-                "logs:DescribeLogStreams",
-                "logs:FilterLogEvents",
-                "logs:GetLogEvents",
-                "rds:DescribeDBClusters",
-                "rds:DescribeDBInstances",
-                "s3:ListAllMyBuckets",
-                "sns:ListTopics",
-                "sqs:ListQueues",
-                "states:ListStateMachines",
-                "sts:GetFederationToken"
-            ],
-            "Resource": "*"
-        }
-    ]
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "apigateway:GET",
+        "appsync:ListGraphqlApis",
+        "cloudformation:DescribeStacks",
+        "cognito-idp:ListUserPools",
+        "dynamodb:DescribeTable",
+        "dynamodb:ListTables",
+        "dynamodb:Query",
+        "dynamodb:Scan",
+        "ec2:DescribeInstances",
+        "ecr:DescribeRepositories",
+        "ecs:ListClusters",
+        "eks:ListClusters",
+        "events:ListEventBuses",
+        "events:ListRules",
+        "iam:ListAccountAliases",
+        "iam:ListRoles",
+        "iam:ListUsers",
+        "lambda:GetFunction",
+        "lambda:ListFunctions",
+        "logs:DescribeLogGroups",
+        "logs:DescribeLogStreams",
+        "logs:FilterLogEvents",
+        "logs:GetLogEvents",
+        "rds:DescribeDBClusters",
+        "rds:DescribeDBInstances",
+        "s3:ListAllMyBuckets",
+        "sns:ListTopics",
+        "sqs:ListQueues",
+        "sts:GetFederationToken",
+        "states:ListStateMachines"
+      ],
+      "Resource": "*"
+    }
+  ]
 }
 
 ```
